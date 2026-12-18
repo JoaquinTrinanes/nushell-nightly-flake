@@ -22,9 +22,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "9f3ce892d30a874a148546d714eeffd5516d9bcb",
-      "url": "https://github.com/nushell/nushell/archive/9f3ce892d30a874a148546d714eeffd5516d9bcb.tar.gz",
-      "hash": "sha256-/huOyfS/Gz11z+UpK7pOc4MV1ZSisEKzOsOFxf63U8M="
+      "revision": "c1634abbd0d5100c5669e6042cd40f2242ea5002",
+      "url": "https://github.com/nushell/nushell/archive/c1634abbd0d5100c5669e6042cd40f2242ea5002.tar.gz",
+      "hash": "sha256-KSKkIby6cH2YfNgPEeSA4mlqqKvlbCne8DXJk9neBJw="
     },
     "tree-sitter-nu": {
       "type": "Git",
