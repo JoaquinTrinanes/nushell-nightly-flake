@@ -17,6 +17,7 @@
   nix-update-script,
   curlMinimal,
   sqlite,
+  aws-lc,
 }:
 let
   inherit (import ./npins) nushell;
@@ -49,6 +50,7 @@ rustPlatform.buildRustPackage {
     zstd
     libgit2
     sqlite
+    aws-lc
   ]
   ++ lib.optionals stdenv.hostPlatform.isDarwin [ zlib ]
   ++ lib.optionals (withDefaultFeatures && stdenv.hostPlatform.isLinux) [ libx11 ]
