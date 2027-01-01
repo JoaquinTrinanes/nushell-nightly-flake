@@ -30,7 +30,7 @@ jobs:
       fail-fast: false
     runs-on: ${{ matrix.os == 'linux' && 'ubuntu-latest' || 'macos-latest' }}
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - name: Setup QEMU
         if: matrix.os == 'linux' && matrix.arch == 'aarch64'
         uses: docker/setup-qemu-action@v3.6.0
